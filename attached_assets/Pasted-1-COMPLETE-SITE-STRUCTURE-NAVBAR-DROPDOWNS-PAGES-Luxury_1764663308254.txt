@@ -1,0 +1,207 @@
+1) COMPLETE SITE STRUCTURE — NAVBAR / DROPDOWNS / PAGES (Luxury 3D theme)
+
+Top Bar (very thin, above navbar)
+
+Left: Hotline: ☎ +91 82880 93880 | Email
+
+Center: “Free Delivery above ₹499” (marquee/ticker)
+
+Right: Social icons + “Franchise Enquiry” CTA (gold border)
+
+Main Navbar (sticky, glassmorphism, subtle 3D shadow)
+
+Logo (left) — animated subtle glow on hover
+
+Menu:
+
+Home
+
+Menu ▾ (mega menu)
+
+Pizzas (sub-categories: Classic, Premium, Vegan)
+
+Pastas
+
+Starters
+
+Breads
+
+Desserts
+
+Beverages
+
+Combos (family, party)
+
+Order Online ▾
+
+Select Branch: Bathinda
+
+Select Branch: Dabwali
+
+Pickup / Delivery
+
+Offers
+
+Branches ▾
+
+Bathinda (link to branch landing)
+
+Dabwali
+
+Franchise
+
+Gallery ▾
+
+Photos
+
+Videos
+
+About Us ▾
+
+Our Story
+
+Our Team
+
+Sustainability
+
+Blog
+
+Contact Us
+
+Right icons: Search (modal), Cart (badge), Account (dropdown: Login, Orders, Logout)
+
+2) HOME PAGE — (3D Luxury, each section admin-configurable)
+
+Order from top to bottom (each block editable via Admin > Content / Banners)
+
+Hero full-bleed (video or layered images)
+
+Big H1, subtext, CTA (Order Now) + small city/branch selector
+
+Animated 3D pizza floating (CSS transform + parallax)
+
+Why Pizzano? (3 cards row, 3D tilting cards)
+
+Fresh Dough / Secret Sauce / Chef Curated
+
+Category strip (icons) — clickable
+
+Admin adds categories and icons (SVG) via Admin > Categories
+
+Best Sellers carousel (3D cards)
+
+Item card: image, name, short desc, price, add-to-cart
+
+Today's Offers / Combos (Promo strip)
+
+Branches Spotlight (Bathinda, Dabwali)
+
+address, hours, call button, map preview
+
+Chef’s Recommendation (big product highlight)
+
+Gallery (masonry, lightbox)
+
+Testimonials (carousel with verified badge)
+
+Franchise Promo (CTA)
+
+button opens Franchise Form modal
+
+Blog Highlights
+
+Newsletter + App download bar
+
+Footer (rich)
+
+quick links, branch addresses, hours, socials, payments accepted icons, copyright
+
+हर product / category / banner / promo block Admin से CRUD होगा और order of sections को drag-drop करके change कर पाएँगे.
+
+3) ADMIN PANEL — FEATURES & UI (exactly जैसा आपने screenshot दिखाया — enhance किया हुआ)
+
+Sidebar (left)
+
+Dashboard (live orders, revenue, pending)
+
+Products
+
+Categories
+
+Orders
+
+Customers
+
+Branches
+
+Banners (Hero, mid-page)
+
+Offers / Combos
+
+Gallery (Photos/Videos)
+
+Franchise Leads
+
+Testimonials
+
+Enquiries / Contact messages
+
+Settings (site config, payment, SMTP, SMS)
+
+SEO Manager (per page meta + schema)
+
+Users / Roles
+
+Logout
+
+Products page (Admin)
+
+Product list table: image, name, sku, price, category, status (available/out), branch visibility (multi-select), actions (edit / delete)
+
+Add Product form:
+
+Name, slug(auto), short desc, long desc (rich editor), price variants (size), veg/non-veg toggle, category (multi), branch visibility (which branches sell it), stock, SKU, prep time, tags, nutrition info (optional)
+
+Add-ons (dynamic rows): name + price + stock
+
+Image uploader: main image + gallery (drag & drop) — auto create optimized versions (thumb, webp)
+
+SEO fields per product (meta title, meta desc)
+
+Image management: crop, rotate, replace
+
+Bulk import via CSV (image URLs supported)
+
+Categories (Admin)
+
+Add / Edit / Delete
+
+Icon upload (SVG)
+
+Sort order
+
+Branch Management
+
+Add branches (name, slug, address, pincode list, lat/lng), opening hours, contact number, manager user
+
+Delivery zones: add pincodes + delivery fee + ETA
+
+Orders
+
+Full order timeline + status update buttons (accept, preparing, out for delivery, delivered)
+
+Printable invoice + thermal print integration
+
+Assign to delivery boy (user management)
+
+Franchise Leads
+
+View leads, change status, add notes, schedule call, export CSV
+
+Settings
+
+Payment gateway keys (Razorpay, Paytm), SMTP config, SMS provider, Google Maps API key, site title/meta defaults, timezone
+
+Users & Roles
+
+Role: Super Admin, Branch Manager (branch restricted), Content Editor, Order Manager
